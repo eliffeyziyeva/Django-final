@@ -1,0 +1,50 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  line-height: 1.6;
+  background: #f7f8fb;
+  color: #222;
+  padding: 24px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+h1 { font-size: 1.25rem; }
+
+main {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(18, 24, 40, 0.06);
+  max-width: 800px;
+}
+
+.question-list { list-style: none; margin-top: 12px; }
+.question-item + .question-item { margin-top: 8px; }
+
+.question-item a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #0b3d91;
+  background: linear-gradient(180deg, rgba(11,61,145,0.04), rgba(11,61,145,0.02));
+}
+
+.question-item a:hover {
+  background: rgba(11,61,145,0.06);
+  transform: translateY(-1px);
+}
